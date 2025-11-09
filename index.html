@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vivek Munikanuga | Portfolio</title>
+    <link rel="stylesheet" href="Styles/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<!-- Navigation  -->
+<header>
+    <nav>
+        <div class="logo">VM</div>
+        <ul class="nav-links">
+            <li><a href="#home" class="active">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#about">About me</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact me</a></li>
+        </ul>
+        <a href="#" class="hire-btn">Hire Me</a>
+    </nav>
+</header>
+
+<!-- Profile Section -->
+<section class="hero" id="home">
+    <div class="content">
+        <p class="intro">Hi I am</p>
+        <h1 class="name fade-name">Vivek Munikanuga</h1>
+        <h2 class="role">Java Full Stack Developer</h2>
+
+        <div class="socials">
+            <a href="https://github.com/vivekmuni" target="_blank"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/vivek-muni-kanuga-848b7b2b6/" target="_blank"><i class="fab fa-linkedin"></i></a>
+        </div>
+
+        <div class="buttons">
+            <a href="#" class="btn hire">Hire Me</a>
+            <a href="#" class="btn cv">Download CV</a>
+        </div>
+    </div>
+
+    <div class="profile">
+        <img src="img/profile.jpg" alt="Vivek Munikanuga">
+    </div>
+</section>
+
+<!-- Services Section -->
+<section id="services" class="scroll-section services-section">
+    <div class="services-container">
+        <h2 class="section-title">My Services</h2>
+        <div class="services-cards">
+            <div class="service-card" data-tilt>
+                <h3>UI/UX Design</h3>
+                <p>Designing intuitive, responsive interfaces with animations, hover effects, and modern aesthetics.</p>
+            </div>
+            <div class="service-card" data-tilt>
+                <h3>API Integration</h3>
+                <p>Seamless backend integration, RESTful services, and real-time data processing for scalable applications.</p>
+            </div>
+            <div class="service-card" data-tilt>
+                <h3>Database Management</h3>
+                <p>Efficient data storage, queries, and optimization using MySQL and SQL Server for robust applications.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Animated  in service -->
+    <canvas id="services-particles"></canvas>
+</section>
+
+<!--  About section  -->
+<section id="about" class="scroll-section about-section">
+    <div class="about-container">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-cards">
+            <div class="about-card" data-tilt>
+                <h3>Who I Am</h3>
+                <p>Hello! I'm Vivek, a passionate Java Full Stack Developer, creating dynamic web apps with robust backends & smooth UX.</p>
+            </div>
+            <div class="about-card" data-tilt>
+                <h3>My Skills</h3>
+                <p>Java,HTML, CSS, JavaScript,MySQL, SQL Server,API integration, Git & GitHub.</p>
+            </div>
+            <div class="about-card" data-tilt>
+                <h3>My Goals</h3>
+                <p>Building scalable apps, exploring AI & microservices, enhancing UX, and creating innovative web solutions.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Animated Particle Background -->
+    <canvas id="about-particles"></canvas>
+</section>
+
+
+
+
+<!-- Projects Section -->
+<section class="scroll-section" id="projects">
+    <h2 class="section-title">My Projects</h2>
+    <div class="project-container">
+        <div class="project-card" style="background-image: url('img/p1.jpeg');">
+            <div class="overlay">
+                <h3>AVA - The AI Voice Assistant</h3>
+                <a href="https://github.com/vivekmuni/AVA_The_Ai_Voice_Assistant" target="_blank" class="btn">View Project</a>
+            </div>
+        </div>
+
+        <div class="project-card" style="background-image: url('img/p2.jpeg');">
+            <div class="overlay">
+                <h3>Gemini Clone</h3>
+                <a href="https://github.com/vivekmuni/Gemini_clone" target="_blank" class="btn">View Project</a>
+            </div>
+        </div>
+
+        <div class="project-card" style="background-image: url('img/p3.jpeg');">
+            <div class="overlay">
+                <h3>Skyease - Flight Booking</h3>
+                <a href="https://github.com/vivekmuni/Skyease-A-flight-booking-application" target="_blank" class="btn">View Project</a>
+            </div>
+        </div>
+
+        <div class="project-card" style="background-image: url('img/p4.jpeg');">
+            <div class="overlay">
+                <h3>My Portfolio</h3>
+                <a href="https://github.com/vivekmuni/My_Portfolio" target="_blank" class="btn">View Project</a>
+            </div>
+        </div>
+
+        <div class="project-card" style="background-image: url('img/p5.jpeg');">
+            <div class="overlay">
+                <h3>Netflix Landing Page</h3>
+                <a href="https://github.com/vivekmuni/Netflix_landing_page" target="_blank" class="btn">View Project</a>
+            </div>
+        </div>
+
+        <div class="project-card" style="background-image: url('img/p6.jpeg');">
+            <div class="overlay">
+                <h3>NextBuy E-Commerce</h3>
+                <a href="https://github.com/vivekmuni/NextBuy-E-Commerce" target="_blank" class="btn">View Project</a>
+            </div>
+        </div>
+
+        <div class="project-card" style="background-image: url('img/p7.jpeg');">
+            <div class="overlay">
+                <h3>Application Form</h3>
+                <a href="https://github.com/vivekmuni/ApplicationForm" target="_blank" class="btn">View Project</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="scroll-section contact-section">
+    <div class="contact-bg">
+        <div class="contact-content">
+            <h2 class="section-title">Get in Touch</h2>
+            <p class="contact-intro">I am always open to discuss your projects or opportunities. Reach out through any of the platforms below!</p>
+            <div class="contact-cards">
+                <!-- Phone -->
+                <div class="contact-card">
+                    <i class="fas fa-phone-alt"></i>
+                    <h3>Phone</h3>
+                    <p>+91 8555896963</p>
+                </div>
+                <!-- Email -->
+                <div class="contact-card">
+                    <i class="fas fa-envelope"></i>
+                    <h3>Email</h3>
+                    <p>vivekmuni1@gmail.com</p>
+                </div>
+                <!-- LinkedIn -->
+                <div class="contact-card">
+                    <i class="fab fa-linkedin"></i>
+                    <h3>LinkedIn</h3>
+                    <a href="https://www.linkedin.com/in/vivek-muni-kanuga-848b7b2b6/" target="_blank">Visit Profile</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<div class="buttons">
+    <a href="#contact" class="btn hire"><span>Hire Me</span></a>
+    <a href="https://docs.google.com/document/d/e/2PACX-1vRbnmb_VH4NqS6hJt0ETZowPitoHwQoknn1Epr3d-_N52q6W6G3Qw1nKlrsu0-B-g/pub"
+       class="btn cv" target="_blank"><span>Download CV</span></a>
+</div>
+
+<script src="Script/script.js"></script>
+</body>
+</html>
+
+
+
